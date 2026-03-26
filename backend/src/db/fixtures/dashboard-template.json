@@ -1,0 +1,131 @@
+{
+  "metrics": [
+    {
+      "key": "totalShipments",
+      "label": "Total Shipment",
+      "value": 34,
+      "changePercentage": 90,
+      "comparisonValue": 4
+    },
+    {
+      "key": "totalExports",
+      "label": "Total Exports",
+      "value": 34,
+      "changePercentage": 90,
+      "comparisonValue": 4
+    },
+    {
+      "key": "totalImports",
+      "label": "Total Import",
+      "value": 34,
+      "changePercentage": 90,
+      "comparisonValue": 4
+    }
+  ],
+  "growth": {
+    "year": [
+      { "label": "0", "value": null },
+      { "label": "1", "value": 285 },
+      { "label": "2", "value": 325 },
+      { "label": "3", "value": 305 },
+      { "label": "4", "value": 375 },
+      { "label": "5", "value": 345 },
+      { "label": "6", "value": 470 },
+      { "label": "7", "value": 330 },
+      { "label": "8", "value": 510 },
+      { "label": "9", "value": 395 },
+      { "label": "10", "value": 640 },
+      { "label": "11", "value": 135 },
+      { "label": "12", "value": 945 }
+    ],
+    "month": [
+      { "label": "1", "value": 110 },
+      { "label": "2", "value": 165 },
+      { "label": "3", "value": 205 },
+      { "label": "4", "value": 190 },
+      { "label": "5", "value": 255 },
+      { "label": "6", "value": 310 },
+      { "label": "7", "value": 285 },
+      { "label": "8", "value": 360 },
+      { "label": "9", "value": 340 },
+      { "label": "10", "value": 415 },
+      { "label": "11", "value": 250 },
+      { "label": "12", "value": 520 }
+    ],
+    "week": [
+      { "label": "Mon", "value": 180 },
+      { "label": "Tue", "value": 245 },
+      { "label": "Wed", "value": 225 },
+      { "label": "Thu", "value": 335 },
+      { "label": "Fri", "value": 295 },
+      { "label": "Sat", "value": 420 },
+      { "label": "Sun", "value": 575 }
+    ]
+  },
+  "shipments": [
+    {
+      "trackingId": "MAF-100-234-291",
+      "sender": "Bunmi Tanny",
+      "receiver": "Mercy",
+      "pickup": "Lagos, Nigeria",
+      "delivery": "Oyo, Nigeria",
+      "amount": "3000",
+      "status": "In-Transit",
+      "paymentStatus": "Paid",
+      "processingTime": "10 hours",
+      "shipmentDate": "Mar 26, 2026",
+      "expectedDelivery": "Mar 29, 2026",
+      "shipmentType": "Express Freight",
+      "packageCount": "03 cartons",
+      "direction": "Export"
+    },
+    {
+      "trackingId": "MAF-100-587-104",
+      "sender": "Bunmi Tanny",
+      "receiver": "Mercy",
+      "pickup": "Port Harcourt, Nigeria",
+      "delivery": "Abuja, Nigeria",
+      "amount": "4500",
+      "status": "Delayed",
+      "paymentStatus": "Pending",
+      "processingTime": "14 hours",
+      "shipmentDate": "Mar 25, 2026",
+      "expectedDelivery": "Mar 31, 2026",
+      "shipmentType": "Priority Cargo",
+      "packageCount": "05 cartons",
+      "direction": "Import"
+    },
+    {
+      "trackingId": "MAF-100-962-552",
+      "sender": "Bunmi Tanny",
+      "receiver": "Mercy",
+      "pickup": "Kano, Nigeria",
+      "delivery": "Enugu, Nigeria",
+      "amount": "6200",
+      "status": "Delivered",
+      "paymentStatus": "Paid",
+      "processingTime": "18 hours",
+      "shipmentDate": "Mar 20, 2026",
+      "expectedDelivery": "Delivered Mar 23, 2026",
+      "shipmentType": "Bulk Cargo",
+      "packageCount": "07 pallets",
+      "direction": "Export"
+    },
+    {
+      "trackingId": "MAF-100-771-660",
+      "sender": "Bunmi Tanny",
+      "receiver": "Mercy",
+      "pickup": "Lagos, Nigeria",
+      "delivery": "Ibadan, Nigeria",
+      "amount": "3800",
+      "status": "Pending",
+      "paymentStatus": "Pending",
+      "processingTime": "8 hours",
+      "shipmentDate": "Mar 24, 2026",
+      "expectedDelivery": "Apr 01, 2026",
+      "shipmentType": "Standard Delivery",
+      "packageCount": "02 boxes",
+      "direction": "Import"
+    }
+  ]
+}
